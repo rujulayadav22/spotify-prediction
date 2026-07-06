@@ -1,0 +1,17 @@
+A Machine Learning project that predicts Spotify song stream counts using audio features such as Danceability, Energy, Loudness, Tempo, Acousticness, and more. This project demonstrates the complete machine learning workflow, from data preprocessing and exploratory data analysis (EDA) to model building, evaluation, and comparison.
+
+##  Project Overview
+
+The objective of this project is to analyze how different audio characteristics influence a songs 'popularity and to compare the performance of different Linear Regression techniques'.
+
+The project includes:
+
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature Selection
+- Simple Linear Regression
+- Multiple Linear Regression
+- Manual Gradient Descent Implementation
+- Model Evaluation
+- Performance Comparison
+
